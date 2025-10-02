@@ -1,0 +1,12 @@
+c:\users\zl0vi\documents\visual studio 2015\Projects\آلة حاسبة بسيطة ومتقدمة 1\آلة حاسبة بسيطة ومتقدمة 1\bin\Debug\آلة حاسبة بسيطة ومتقدمة 1.exe.config
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\آلة حاسبة بسيطة ومتقدمة 1\آلة حاسبة بسيطة ومتقدمة 1\obj\Debug\آلة حاسبة بسيطة ومتقدمة 1.vbprojResolveAssemblyReference.cache
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\آلة حاسبة بسيطة ومتقدمة 1\آلة حاسبة بسيطة ومتقدمة 1\obj\Debug\آلة_حاسبة_بسيطة_ومتقدمة_1.Form1.resources
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\آلة حاسبة بسيطة ومتقدمة 1\آلة حاسبة بسيطة ومتقدمة 1\obj\Debug\آلة_حاسبة_بسيطة_ومتقدمة_1.Resources.resources
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\آلة حاسبة بسيطة ومتقدمة 1\آلة حاسبة بسيطة ومتقدمة 1\obj\Debug\آلة حاسبة بسيطة ومتقدمة 1.vbproj.GenerateResource.Cache
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\آلة حاسبة بسيطة ومتقدمة 1\آلة حاسبة بسيطة ومتقدمة 1\obj\Debug\آلة حاسبة بسيطة ومتقدمة 1.xml
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\آلة حاسبة بسيطة ومتقدمة 1\آلة حاسبة بسيطة ومتقدمة 1\bin\Debug\آلة حاسبة بسيطة ومتقدمة 1.exe
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\آلة حاسبة بسيطة ومتقدمة 1\آلة حاسبة بسيطة ومتقدمة 1\bin\Debug\آلة حاسبة بسيطة ومتقدمة 1.pdb
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\آلة حاسبة بسيطة ومتقدمة 1\آلة حاسبة بسيطة ومتقدمة 1\bin\Debug\آلة حاسبة بسيطة ومتقدمة 1.xml
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\آلة حاسبة بسيطة ومتقدمة 1\آلة حاسبة بسيطة ومتقدمة 1\obj\Debug\آلة حاسبة بسيطة ومتقدمة 1.exe
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\آلة حاسبة بسيطة ومتقدمة 1\آلة حاسبة بسيطة ومتقدمة 1\obj\Debug\آلة حاسبة بسيطة ومتقدمة 1.pdb
+C:\Users\zl0vi\Documents\Visual Studio 2015\Projects\آلة حاسبة بسيطة ومتقدمة 1\آلة حاسبة بسيطة ومتقدمة 1\obj\Debug\آلة_حاسبة_بسيطة_ومتقدمة_1.Form2.resources
